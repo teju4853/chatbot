@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MR AI Assistant</title>
+
+<link rel="stylesheet" href="new_style.css">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="bg"></div>
+
+<nav class="navbar">
+  <h2>🤖 MR AI Assistant</h2>
+  <span class="status">● Online</span>
+</nav>
+
+<section class="hero">
+  <h1>Smart <span>AI Assistant</span></h1>
+  <p>Ask anything about anatomy, pharmacy, and simulations.</p>
+</section>
+
+<div class="chat-btn" onclick="toggleChat()">💬</div>
+
+<div class="chat-window" id="chatWindow">
+
+  <div class="chat-header">
+    MR AI Assistant
+    <span onclick="toggleChat()">✖</span>
+  </div>
+
+  <div class="chat-body" id="chatBox"></div>
+
+  <div class="chat-input">
+    <input id="userInput" placeholder="Type message...">
+    <button onclick="sendMessage()">➤</button>
+  </div>
+
+</div>
+
+<script src="new_script.js"></script>
+
+</body>
+</html>
